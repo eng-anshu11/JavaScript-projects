@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>try your self</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+<body style="background-color: #212122; color: #ffff;">
+    <div id="wrapper">
+    <h1>Number Guessing Game</h1>
+    <p>Try and guess a random number between 1 and 50.</p>
+    <p>You have 10 attempts to guess the right number.</p>
+</br>
+     <form class="form">
+        <label for="guessField" id="guess">Guess a Number</label>
+    <input type="text" id="submm" class="label">
+    <input type="submit" id="sub" value="Submit" class="submitGuess">
+    </form>
+
+    <div class="para01">
+        <p>Previous Guesses<span class="previousGuess"></span></p>
+        <p>Guesses Remaining:<span class="results">10</span></p>
+        <p class="lowOrHigh"></p>
+    </div>
+    </div>
+</body>
+<script src="guess.js"></script>
+</html>
